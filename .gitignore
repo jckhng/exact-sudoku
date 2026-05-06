@@ -1,0 +1,7 @@
+dist/
+release/
+
+# Native build outputs
+*.o
+exact-sudoku
+smoke-test

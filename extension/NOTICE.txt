@@ -1,0 +1,4 @@
+Exact Sudoku is an unofficial Kindle-friendly Sudoku application.
+
+It uses a standalone GTK2/Cairo implementation for Kindle. Project
+provenance and upstream references are documented in docs/PROVENANCE.md.
